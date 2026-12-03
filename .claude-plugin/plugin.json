@@ -1,0 +1,21 @@
+{
+  "name": "mj-instcreator",
+  "displayName": "MJ InstCreator AI",
+  "version": "0.5.0-rc.1",
+  "description": "Skills for Instagram creators: Reels, carousels, captions, SEO, hashtags, FFmpeg editing, analytics and organic growth. Host-native; no runtime to install.",
+  "author": {
+    "name": "Manikandan J",
+    "url": "https://github.com/MJ-Tech-Nexus"
+  },
+  "homepage": "https://github.com/MJ-Tech-Nexus/mj-instcreator-ai",
+  "repository": "https://github.com/MJ-Tech-Nexus/mj-instcreator-ai",
+  "license": "MIT",
+  "keywords": [
+    "instagram",
+    "reels",
+    "video",
+    "ffmpeg",
+    "content",
+    "skills"
+  ]
+}

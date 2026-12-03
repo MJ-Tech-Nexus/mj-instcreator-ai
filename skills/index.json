@@ -1,0 +1,231 @@
+{
+ "schema": "mj-skills/1",
+ "version": "0.5.0rc1",
+ "count": 32,
+ "skills": [
+  {
+   "name": "mj-instcreator",
+   "group": "entry",
+   "status": "host-assisted",
+   "description": "Entry point for MJ InstCreator AI, the Instagram creator toolkit: Reels, carousels, captions, SEO, hashtags, editing, analytics and growth. Use when the user asks for Instagram content help without naming a specific skill.",
+   "path": "skills/mj-instcreator/SKILL.md"
+  },
+  {
+   "name": "mj-creator",
+   "group": "entry",
+   "status": "host-assisted",
+   "description": "Creative director and orchestrator: turns a request (a Reel, carousel, series, repurposing, analytics question) into an ordered plan of specialist skills with human checkpoints, then runs it. Use for multi-step creator work.",
+   "path": "skills/mj-creator/SKILL.md"
+  },
+  {
+   "name": "mj-research",
+   "group": "intelligence",
+   "status": "host-assisted",
+   "description": "Topic researcher: gathers facts, examples, statistics and sources for a content idea, with dates and links. Use before scripting anything factual.",
+   "path": "skills/mj-research/SKILL.md"
+  },
+  {
+   "name": "mj-trends",
+   "group": "intelligence",
+   "status": "host-assisted",
+   "description": "Trend scout: finds current topics, formats and audio relevant to the niche, labelled with evidence and date. Use when the user asks what is trending or wants timely ideas.",
+   "path": "skills/mj-trends/SKILL.md"
+  },
+  {
+   "name": "mj-algorithm",
+   "group": "intelligence",
+   "status": "host-assisted",
+   "description": "Instagram ranking explainer: answers how Feed, Reels, Stories, Explore and Search rank content, using dated official statements and clearly labelled unknowns. Use for algorithm and reach questions.",
+   "path": "skills/mj-algorithm/SKILL.md"
+  },
+  {
+   "name": "mj-audience",
+   "group": "intelligence",
+   "status": "host-assisted",
+   "description": "Audience analyst: defines who the content is for, their problems, language and what they search, from the user's knowledge and data. Use when targeting is unclear.",
+   "path": "skills/mj-audience/SKILL.md"
+  },
+  {
+   "name": "mj-competitor",
+   "group": "intelligence",
+   "status": "host-assisted",
+   "description": "Competitor reviewer: compares public content of accounts the user names (topics, formats, hooks, posting rhythm) and finds gaps. Use when the user wants to learn from similar creators.",
+   "path": "skills/mj-competitor/SKILL.md"
+  },
+  {
+   "name": "mj-strategy",
+   "group": "intelligence",
+   "status": "host-assisted",
+   "description": "Content strategist: sets goals, content pillars, formats and a test plan aligned with the user's objective. Use for planning a channel or campaign.",
+   "path": "skills/mj-strategy/SKILL.md"
+  },
+  {
+   "name": "mj-calendar",
+   "group": "intelligence",
+   "status": "host-assisted",
+   "description": "Content calendar planner: turns pillars and topics into dated posts with formats, in the user's time zone. Use for schedules, series and campaigns.",
+   "path": "skills/mj-calendar/SKILL.md"
+  },
+  {
+   "name": "mj-hook",
+   "group": "writing",
+   "status": "host-assisted",
+   "description": "Hook writer: creates opening lines and first-frame text that earn the first seconds of attention without clickbait. Use when starting a Reel, carousel or caption.",
+   "path": "skills/mj-hook/SKILL.md"
+  },
+  {
+   "name": "mj-script",
+   "group": "writing",
+   "status": "host-assisted",
+   "description": "Script writer: writes Reel and carousel scripts with scenes, narration, on-screen text and timing at a natural speaking pace. Use for any new video or carousel text.",
+   "path": "skills/mj-script/SKILL.md"
+  },
+  {
+   "name": "mj-caption",
+   "group": "writing",
+   "status": "host-assisted",
+   "description": "Caption writer: writes the post caption with the keyword in the first line, value, call to action and alt text. Use for any post.",
+   "path": "skills/mj-caption/SKILL.md"
+  },
+  {
+   "name": "mj-keyword",
+   "group": "writing",
+   "status": "host-assisted",
+   "description": "Keyword finder: extracts primary, secondary and long-tail keywords from the user's content and audience language, without invented volumes. Use before SEO, captions and hashtags.",
+   "path": "skills/mj-keyword/SKILL.md"
+  },
+  {
+   "name": "mj-seo",
+   "group": "writing",
+   "status": "host-assisted",
+   "description": "Instagram SEO checker: reviews caption, on-screen text, cover text, alt text and profile for search discoverability, with intent and clusters. Use when the user asks about SEO, search or discoverability.",
+   "path": "skills/mj-seo/SKILL.md"
+  },
+  {
+   "name": "mj-hashtag",
+   "group": "writing",
+   "status": "host-assisted",
+   "description": "Hashtag selector: picks relevant hashtags (topic, audience, format, location, the user's own brand) with no fixed count, within the platform cap. Use when the user asks for hashtags.",
+   "path": "skills/mj-hashtag/SKILL.md"
+  },
+  {
+   "name": "mj-localize",
+   "group": "writing",
+   "status": "host-assisted",
+   "description": "Localizer: adapts scripts, captions and on-screen text to another language or region, keeping meaning, tone and length. Use for translations and regional versions.",
+   "path": "skills/mj-localize/SKILL.md"
+  },
+  {
+   "name": "mj-compliance",
+   "group": "writing",
+   "status": "host-assisted",
+   "description": "Compliance reviewer: checks rights (music, footage, fonts, logos), disclosures (paid partnerships, AI content), claims and platform rules before production and posting. Use before any render or post.",
+   "path": "skills/mj-compliance/SKILL.md"
+  },
+  {
+   "name": "mj-brand",
+   "group": "design",
+   "status": "host-assisted",
+   "description": "Brand keeper: records the user's own name, handle, colours, fonts and logo, and applies them only when given. Use when the user wants branding or a watermark.",
+   "path": "skills/mj-brand/SKILL.md"
+  },
+  {
+   "name": "mj-storyboard",
+   "group": "design",
+   "status": "host-assisted",
+   "description": "Storyboarder: turns a script into shot-by-shot frames with visuals, text placement, motion and timing. Use for premium planning or filmed content.",
+   "path": "skills/mj-storyboard/SKILL.md"
+  },
+  {
+   "name": "mj-visual",
+   "group": "design",
+   "status": "local-tools",
+   "description": "Visual designer: chooses theme colours, fonts and layout for Reels and carousels, and renders text cards with FFmpeg. Use when deciding the look.",
+   "path": "skills/mj-visual/SKILL.md"
+  },
+  {
+   "name": "mj-thumbnail",
+   "group": "design",
+   "status": "local-tools",
+   "description": "Cover designer: picks or renders a Reel cover or post thumbnail with short keyword text. Use when the user needs a cover image.",
+   "path": "skills/mj-thumbnail/SKILL.md"
+  },
+  {
+   "name": "mj-voice",
+   "group": "media",
+   "status": "local-tools",
+   "description": "Voice producer: chooses a local voice by language, region and gender, or uses the user's own recording, and produces narration audio. Use for voice-over.",
+   "path": "skills/mj-voice/SKILL.md"
+  },
+  {
+   "name": "mj-audio",
+   "group": "media",
+   "status": "local-tools",
+   "description": "Audio editor: adds or replaces music, mixes voice and music, normalises loudness, reduces noise and extracts audio. Use for any sound work.",
+   "path": "skills/mj-audio/SKILL.md"
+  },
+  {
+   "name": "mj-subtitle",
+   "group": "media",
+   "status": "local-tools",
+   "description": "Subtitle maker: writes .srt captions timed to the narration and burns or exports them. Use when the user wants subtitles.",
+   "path": "skills/mj-subtitle/SKILL.md"
+  },
+  {
+   "name": "mj-video",
+   "group": "media",
+   "status": "local-tools",
+   "description": "Reel producer: renders an approved script into a 9:16 Reel with local voice, scene cards, subtitles, music and loudness, then verifies it. Use to produce a video from a script.",
+   "path": "skills/mj-video/SKILL.md"
+  },
+  {
+   "name": "mj-editor",
+   "group": "media",
+   "status": "local-tools",
+   "description": "Video editor: trims, cuts, joins, reframes, resizes, rotates, colour-corrects, adds text, logos, picture-in-picture, green-screen backgrounds, fades and speed changes with FFmpeg. Use to edit an existing video.",
+   "path": "skills/mj-editor/SKILL.md"
+  },
+  {
+   "name": "mj-carousel",
+   "group": "media",
+   "status": "local-tools",
+   "description": "Carousel builder: turns key points into slide images (4:5, 1:1 or 9:16) with alt text. Use for carousel or static posts.",
+   "path": "skills/mj-carousel/SKILL.md"
+  },
+  {
+   "name": "mj-repurpose",
+   "group": "media",
+   "status": "local-tools",
+   "description": "Repurposing editor: turns one long video, Reel or script into clips, other aspect ratios, a carousel and captions. Use when the user asks to repurpose, cut down or turn content into clips or posts.",
+   "path": "skills/mj-repurpose/SKILL.md"
+  },
+  {
+   "name": "mj-publish",
+   "group": "growth",
+   "status": "host-assisted",
+   "description": "Publishing preparer: builds an upload-ready package (media, caption, hashtags, alt text, cover, checklist, checksums) for manual posting; optionally documents the official API. Use when the user is ready to post.",
+   "path": "skills/mj-publish/SKILL.md"
+  },
+  {
+   "name": "mj-analytics",
+   "group": "growth",
+   "status": "host-assisted",
+   "description": "Analytics reader: analyses the user's Instagram export (rates, formats, timing, hashtags, baselines, experiments) without inventing numbers. Use for performance questions.",
+   "path": "skills/mj-analytics/SKILL.md"
+  },
+  {
+   "name": "mj-growth",
+   "group": "growth",
+   "status": "host-assisted",
+   "description": "Organic growth coach: turns analytics and official guidance into a focused plan (formats, hooks, collaboration, community, trial reels). Use when the user wants more reach or followers without ads.",
+   "path": "skills/mj-growth/SKILL.md"
+  },
+  {
+   "name": "mj-tester",
+   "group": "growth",
+   "status": "local-tools",
+   "description": "Quality checker: verifies tools, media outputs, texts and approvals before delivery, and reports pass/fail honestly. Use before handing anything over.",
+   "path": "skills/mj-tester/SKILL.md"
+  }
+ ]
+}

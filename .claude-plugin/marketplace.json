@@ -1,0 +1,22 @@
+{
+  "name": "mj-instcreator-marketplace",
+  "owner": {
+    "name": "Manikandan J",
+    "url": "https://github.com/MJ-Tech-Nexus"
+  },
+  "plugins": [
+    {
+      "name": "mj-instcreator",
+      "source": "./",
+      "description": "Skills for Instagram creators: Reels, carousels, captions, SEO, hashtags, FFmpeg editing, analytics and organic growth. Host-native; no runtime to install.",
+      "version": "0.5.0-rc.1",
+      "category": "productivity",
+      "tags": [
+        "instagram",
+        "reels",
+        "video",
+        "skills"
+      ]
+    }
+  ]
+}

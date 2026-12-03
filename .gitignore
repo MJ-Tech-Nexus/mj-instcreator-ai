@@ -1,0 +1,14 @@
+# Local work and generated files
+mj-project/
+*.mp4
+*.mov
+*.wav
+*.m4a
+*.aiff
+*.jpg
+*.png
+approval.txt
+.env
+.env.*
+.DS_Store
+Thumbs.db
